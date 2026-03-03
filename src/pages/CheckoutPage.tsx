@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Check, ChevronRight, CreditCard, Truck, MapPin, Lock } from 'lucide-react';
-import { useStore } from '@/store';
+import { useStore } from '@/sections/store';
 import { Separator } from '@/components/ui/separator';
 
 const steps = [

@@ -14,7 +14,7 @@ import {
   Plus
 } from 'lucide-react';
 import { getBookById, books } from '@/data/books';
-import { useStore } from '@/store';
+import { useStore } from '@/sections/store';
 import { BookCard } from '@/components/BookCard';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 

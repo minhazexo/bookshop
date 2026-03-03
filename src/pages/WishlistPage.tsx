@@ -1,6 +1,6 @@
 import { Heart, ShoppingBag } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { useStore } from '@/store';
+import { useStore } from '@/sections/store';
 import { getBookById } from '@/data/books';
 import { BookCard } from '@/components/BookCard';
 

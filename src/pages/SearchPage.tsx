@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Search, SlidersHorizontal, Grid3X3, List, X } from 'lucide-react';
 import { searchBooks, filterBooks, categories } from '@/data/books';
-import { useStore } from '@/store';
+import { useStore } from '@/sections/store';
 import { BookCard } from '@/components/BookCard';
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from '@/components/ui/sheet';
 

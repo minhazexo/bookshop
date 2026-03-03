@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 import { ShoppingBag, Trash2, Plus, Minus, ArrowRight, Gift } from 'lucide-react';
-import { useStore } from '@/store';
+import { useStore } from '@/sections/store';
 import { Link } from 'react-router-dom';
 import { Separator } from '@/components/ui/separator';
 

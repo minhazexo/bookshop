@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Heart, ShoppingCart, Star, Eye } from 'lucide-react';
-import { useStore } from '@/store';
+import { useStore } from '@/sections/store';
 import type { Book } from '@/types';
 
 interface BookCardProps {

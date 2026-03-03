@@ -12,7 +12,7 @@ import {
   Sun,
   BookOpen
 } from 'lucide-react';
-import { useStore } from '@/store';
+import { useStore } from '@/sections/store';
 import { categories } from '@/data/books';
 
 export function Header() {

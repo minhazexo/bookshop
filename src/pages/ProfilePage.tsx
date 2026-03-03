@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 import { User, Package, Heart, MapPin, LogOut, ChevronRight } from 'lucide-react';
-import { useStore } from '@/store';
+import { useStore } from '@/sections/store';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
 export function ProfilePage() {

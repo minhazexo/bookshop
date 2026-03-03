@@ -1,7 +1,7 @@
 import { useParams, Link } from 'react-router-dom';
 import { ChevronRight, SlidersHorizontal } from 'lucide-react';
 import { categories, getBooksByCategory } from '@/data/books';
-import { useStore } from '@/store';
+import { useStore } from '@/sections/store';
 import { BookCard } from '@/components/BookCard';
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from '@/components/ui/sheet';
 import { useState } from 'react';
