@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookHaven Admin</title>
+    <script type="module" crossorigin src="/assets/index-DWQQDbl0.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-B9VB63i3.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // Redirect to hash-based admin route
+      if (!window.location.hash.includes('/admin')) {
+        window.location.hash = '#/admin';
+      }
+    </script>
+  </body>
+</html>
